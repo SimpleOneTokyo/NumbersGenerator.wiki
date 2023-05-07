@@ -43,7 +43,7 @@ If it otherwise breaches applicable laws or regulations.
 Notwithstanding the preceding Paragraph, any information other than the Personal Information, such as the History and Characteristic Information, shall not be disclosed in principle.
 
 # Modification and Deletion of Personal Information
-If you believe that any personal information held by us is false, please send an email to [simpleone.vr@gmail.com](mailto:simpleone.vr@gmail.com). Any User may request us to correct or delete such personal information in accordance with the procedures set forth by us.
+If you believe that any personal information held by us is false, please send an email to [simpleonetokyo@gmail.com](mailto:simpleonetokyo@gmail.com). Any User may request us to correct or delete such personal information in accordance with the procedures set forth by us.
 When we finds it necessary to accept the request of the User under the preceding Paragraph, it shall modify or delete such Personal Information without delay and inform this to the User.
 
 # Suspension of Use, Etc. of Personal Information
@@ -57,4 +57,4 @@ We may amend the terms of this Policy without notice to Users. Unless otherwise 
 # Contact for Inquiries
 Please direct any inquiries on this Policy to the following:
 
-E-mail address： [yunalus@gmail.com](mailto:yunalus@gmail.com)
+E-mail address： [simpleonetokyo@gmail.com](mailto:simpleonetokyo@gmail.com)
